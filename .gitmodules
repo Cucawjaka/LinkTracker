@@ -1,0 +1,6 @@
+[submodule "bot-service"]
+	path = bot-service
+	url = git@github.com:Cucawjaka/bot-service.git
+[submodule "scrapper-service"]
+	path = scrapper-service
+	url = git@github.com:Cucawjaka/scrapper-service.git
